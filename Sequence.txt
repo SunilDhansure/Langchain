@@ -1,0 +1,6 @@
+Chat Model             ------ ollamaBook.py, LangBook.py
+Embedding Model        ------ embedding.py
+PromptTemplate         ------ promptGenerator.py, chatbot.py, chatPromptTemplate.py 
+WithStructuredOutput   ------ structured_typedDict.py, structured_Pydantic.py, structured_json_output.py 
+OutputParsers          ------ my_stroutputParser.py, my_jsonOutputParser.py, my_PydanticOutputParser.py
+Chains                 ------ chain_sequential.py, chain_parallel.py, chain_conditional.py
