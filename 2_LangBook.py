@@ -26,6 +26,3 @@ prompt_template = PromptTemplate(
 myPrompt = prompt_template.format(topic = 'Black holes', n = 3)
 # print(myPrompt)
 # print(llm.invoke(myPrompt).content)
-
-
-# ---->>> Memory **************************************************************************
