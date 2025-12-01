@@ -15,7 +15,7 @@
 from langchain_ollama import ChatOllama
 from typing import TypedDict, Annotated, Optional, Literal
 
-model = ChatOllama(model = 'llama3.2:1b')
+model = ChatOllama(model = 'gemma3:4b')
 
 class Review(TypedDict):
 

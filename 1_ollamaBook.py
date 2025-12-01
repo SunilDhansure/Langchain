@@ -1,6 +1,6 @@
 # pip install ollama
 # ollama list
-# ollama pull llama3.2:1b
+# ollama pull gemma3:4b
 # ollama rm <mod_name>
 
 # ------------------------------------- OLLAMA ---------------------------------------------

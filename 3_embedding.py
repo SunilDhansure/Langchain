@@ -2,7 +2,7 @@
 
 from langchain_ollama import OllamaEmbeddings
 
-embeddings = OllamaEmbeddings(model = 'nomic-embed-text')
+embeddings = OllamaEmbeddings(model = 'nomic-embed-text')  # ollama pull nomic-embed-text
 
 line1 = 'This is 1st'
 single_embed = embeddings.embed_query(line1)

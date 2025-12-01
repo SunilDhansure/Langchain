@@ -7,7 +7,7 @@
 
 from langchain_ollama import ChatOllama
 
-llm = ChatOllama(model = 'llama3.2:1b', temperature = 0.9, max_completion_tokens=12)
+llm = ChatOllama(model = 'gemma3:4b', temperature = 0.9, max_completion_tokens=12)
 response = llm.invoke('What is LLM?')
 print(response.content)
 

@@ -4,7 +4,7 @@ from langchain_ollama import ChatOllama
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 
-model = ChatOllama(model = 'tinyllama:latest', temperature = 0.2)
+model = ChatOllama(model = 'gemma3:4b', temperature = 0.2)
 
 parser = StrOutputParser()
 

@@ -14,7 +14,7 @@ loaded_temp = load_prompt('template.json')
 topic, question = 'Biology', 'What is photosynthesis'
 
 from langchain_ollama import ChatOllama
-llm = ChatOllama(model = 'llama3.2:1b')
+llm = ChatOllama(model = 'gemma3:4b')
 
 chain = loaded_temp | llm 
 result = chain.invoke({'topic' : topic, 'question' : question}) 

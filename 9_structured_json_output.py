@@ -16,7 +16,7 @@
 
 from langchain_ollama import ChatOllama
 
-model = ChatOllama(model = 'llama3.2:1b')
+model = ChatOllama(model = 'gemma3:4b')
 
 json_schema = {
   "title": "Review",

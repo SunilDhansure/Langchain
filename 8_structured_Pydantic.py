@@ -26,7 +26,7 @@ from typing import Optional, Literal
 from pydantic import BaseModel, Field
 
 
-model = ChatOllama(model = 'llama3.2:1b')
+model = ChatOllama(model = 'gemma3:4b')
 
 # schema
 class Review(BaseModel):
